@@ -10,18 +10,6 @@ I bridge **enterprise SAP S/4HANA OTC architecture** with **autonomous desktop a
 
 ---
 
-## 🏗️ Flagship Systems & Builds
-
-| Project | Domain | Architecture & Highlights |
-| :--- | :--- | :--- |
-| **SAP AI Control** | Autonomous SAP GUI Execution | Governed TypeScript Control Kernel (`LLM proposes; Kernel governs`) + Python Win32 COM (`pywin32`) / UIA v3 actuator + offline SQLite Process Brain synthesized from SAP-SAM + Two-Phase DB Verification (`SM13` / table proof) |
-| **SAP SD Visual Brain** | Interactive ERP Architecture | **Tauri + React + TypeScript + React Flow** desktop app mapping live OTC flows to relational DB schemas (`VBAK`/`VBAP`/`PRCD_ELEMENTS`/`VKOA`), featuring a 16-column `V/08` Pricing Simulator & S/4HANA delta engine |
-| **JOBSTAR** | Remote Job Intelligence OS | **Python + FastAPI + SQLite WAL** multi-ATS radar (Greenhouse, Lever, Ashby) with 24h/48h/7d freshness decay, zero-cookie hiring-manager discovery, Deep Research ingestion & multi-CV routing |
-| **TraderJury** | Prop Firm Watchdog & Ledger | **Next.js 14 + TypeScript + Tailwind + Framer Motion + Supabase Realtime** forensic dispute platform (`traderjury.online`) with Z-score anomaly radar, AI breakdown composer & draggable heatmap tray |
-| **Sterling Terminal** | Quantitative AI Co-Pilot | **FastAPI + Async SQLite WAL + WebSockets + Lightweight Charts** multi-agent XAUUSD/Futures execution cockpit with deterministic SMC math, drawdown governors & episodic knowledge-graph memory |
-| **Swift Solutions eFSR** | Industrial Field Service PWA | **Next.js + Supabase (RBAC/RLS + Private Signed Storage) + `@react-pdf/renderer`** mobile field reporting & admin system generating 3-page A4 industrial DG maintenance PDFs |
-
----
 
 ## 🛠️ Core Stack
 
